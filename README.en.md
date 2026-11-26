@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,60:512BD4,100:00BC8C&height=150&section=header&text=AvaliaAula%20%E2%80%A2%20JSchool&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Fullstack%20Course%20%26%20Class%20Evaluation%20System&descSize=16&descAlignY=64" width="100%" alt="Projeto Integrador Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,60:512BD4,100:00BC8C&height=150&section=header&text=AvaliaAula%20%E2%80%A2%20JSchool&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Fullstack%20Course%20and%20Class%20Evaluation%20System&descSize=16&descAlignY=64" width="100%" alt="Projeto Integrador Banner" />
 </div>
 
 <p align="center">
