@@ -134,6 +134,17 @@ flutter run
 
 ---
 
+## 📚 O que foi Aprendido
+
+Este projeto acadêmico serviu como laboratório prático para integrar múltiplas camadas de um sistema real:
+
+- **Construção de API REST em C# / ASP.NET Core (.NET 6):** criação de controllers, rotas HTTP (`GET`, `POST`, `PUT`, `DELETE`) e configuração de CORS.
+- **ORM e Banco Relacional:** modelagem de tabelas com chave estrangeira (`disciplina` → `avaliacao`) em **MySQL** e consultas relacionais (`Include`, `Where`, `OrderBy`, `Distinct`) usando **Entity Framework Core + Pomelo**.
+- **Consumo de API no Front-end:** integração assíncrona via **jQuery AJAX**, renderização dinâmica de tabelas, filtros e ordenação em tempo real.
+- **Primeiros passos em Mobile com Flutter:** criação de formulários, estado interativo (`StatefulWidget`) e avaliação por estrelas em Dart.
+
+---
+
 ## 👨‍💻 Autor
 
 Desenvolvido por **[Lucas Baumann](https://github.com/Lucas-Baumann)** · [LinkedIn](https://www.linkedin.com/in/lucas-baumann1/)

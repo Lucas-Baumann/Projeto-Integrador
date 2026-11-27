@@ -1,0 +1,13 @@
+# .NET build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Flutter / Dart build artifacts
+Flutter/build/
+Flutter/.dart_tool/
+Flutter/.packages
+Flutter/.pub-cache/
+Flutter/.pub/

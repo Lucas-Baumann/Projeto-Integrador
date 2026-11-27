@@ -134,6 +134,17 @@ flutter run
 
 ---
 
+## 📚 What I Learned
+
+This academic project served as a hands-on lab to integrate multiple layers of a full-stack system:
+
+- **Building a REST API with C# / ASP.NET Core (.NET 6):** designing controllers, HTTP verbs (`GET`, `POST`, `PUT`, `DELETE`), and CORS policies.
+- **ORM & Relational Database Design:** modeling foreign-key relationships (`disciplina` → `avaliacao`) in **MySQL** and querying with **Entity Framework Core + Pomelo** (`Include`, `Where`, `OrderBy`, `Distinct`).
+- **Front-end API Consumption:** async **jQuery AJAX** calls, dynamic table rendering, live filtering, and sorting.
+- **Mobile Prototyping with Flutter:** building interactive forms, stateful star-rating widgets (`StatefulWidget`), and Dart basics.
+
+---
+
 ## 👨‍💻 Author
 
 Built by **[Lucas Baumann](https://github.com/Lucas-Baumann)** · [LinkedIn](https://www.linkedin.com/in/lucas-baumann1/)

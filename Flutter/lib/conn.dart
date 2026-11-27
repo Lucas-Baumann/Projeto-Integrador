@@ -8,8 +8,8 @@ Future conn() async {
       host: 'localhost',
       port: 3306,
       user: 'root',
-      db: 'db',
-      password: 'predio10'));
+      db: 'Jschool',
+      password: 'YOUR_MYSQL_PASSWORD'));
 
   // Create a table
   await conn.query(
